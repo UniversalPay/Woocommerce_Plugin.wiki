@@ -52,7 +52,7 @@ Note: the Test URL fields in the below screenshots will be removed in a later re
 
 ![config2](https://user-images.githubusercontent.com/20408449/64356194-5bc63200-cffa-11e9-875d-f84f03efb6e9.png)
 
-Refunds
+## Refunds
 To carry out a refund is simple.
 1.	Just go to the WooCommerce > Orders, it will show all the finished order lists:
 ![refunds1](https://user-images.githubusercontent.com/20408449/64356406-bbbcd880-cffa-11e9-9fb9-ccf7ae2e9ebd.png)
