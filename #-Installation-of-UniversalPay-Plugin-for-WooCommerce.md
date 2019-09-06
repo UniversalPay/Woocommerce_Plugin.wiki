@@ -1,4 +1,3 @@
-# Installation of UniversalPay Plugin for WooCommerce
 ## Introduction
 This manual is for the installation, configuration and the use of the payment module for WooCommerce and Intelligent Payments. 
 
