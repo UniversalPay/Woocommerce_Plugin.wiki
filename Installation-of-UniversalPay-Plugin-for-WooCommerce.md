@@ -7,7 +7,7 @@ System requirements:
 * WP Memory limit of 128 MB or higher
 * MySQL 5.6 or greater (or MariaDB 10 or greater)
 * Intelligent Payments Merchant ID / password
-* Intelligent Payments payment plugin distribution package: woocommerce-gateway-evopayments.zip
+* Intelligent Payments payment plugin distribution package: woocommerce-_plugin.zip from the code section of the repository.
 
 Before we dive into installation part, we have the below assumptions:
 * You have installed WordPress and WooCommerce properly
